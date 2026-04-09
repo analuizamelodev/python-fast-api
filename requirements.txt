@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+SQLAlchemy
+pSYCOPG2-BINARY
+pydantic
