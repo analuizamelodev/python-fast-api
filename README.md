@@ -1,4 +1,4 @@
-# Python FastAPI CRUD
+# Python FastAPI
 
 A REST API built with FastAPI for managing items, following good practices for structure, validation, and database integration.
 
